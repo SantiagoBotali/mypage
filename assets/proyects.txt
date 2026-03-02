@@ -1,0 +1,32 @@
+Proyecto:
+CREDA
+El proyecto de CREDA es de deteccion de riesgo crediticio para clientes con default. Hay 3 imagenes correspondientes al repositorio.
+Las tecnologias utilizadas fueron python, jupyter, matplotlib, numpy, pandas, scikit learn, seaboorn, xgboost, lightgmb, catboost, docker, redis, javascript
+Link del repo: https://github.com/Carlos0550/Creda
+
+Proyecto:
+Predicción de clientes para marketing de bicicletas
+Proyecto realizado en la materia universitaria Minería de Datos
+Tecnologias: Python, Matplotlib, Pandas, Scikit-Learn, SPSS Modeler, SPSS Rational, SPSS Statistic and
+classification models.
+Desarrollo de un modelo de machine learning para optimizar una campaña de email marketing,
+incrementando las ventas de bicicletas mediante segmentación dirigida de clientes.
+● Segmentación de compradores potenciales en tres categorías según la probabilidad de compra,
+mejorando la personalización y las tasas de conversión.
+● Implementación de modelos de clasificación utilizando Python, Scikit-Learn y herramientas SPSS,
+incrementando la precisión predictiva de las estrategias de marketing.
+● Análisis de datos de clientes con Pandas y Matplotlib, generando insights accionables para optimizar la
+efectividad de la campaña.
+● Tecnologías principales: Python, Pandas, Matplotlib, Scikit-Learn, SPSS Modeler, SPSS Rational, SPSS
+Statistics y modelos de clasificación.
+Link del repo: https://github.com/adrielgorosito/Mineria-de-datos-TP
+
+
+Proyecto:
+BG Electronics
+E-commerce de productos de computacion hecho en Java con bootstrap
+Link del repo: https://github.com/adrielgorosito/javaTP
+
+Proyecto analisis con fractales -> repositorio: https://github.com/JoaquinZubiri/Tp-Geneticos-Investigacion
+
+Repo estacionamiento: https://github.com/SantiagoBotali/EI-Estacionamiento
