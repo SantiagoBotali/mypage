@@ -76,11 +76,8 @@ const translations = {
     'contact-ph-subject': '¿De qué querés hablar?',
     'contact-ph-message': 'Contame más sobre tu proyecto o consulta...',
     'contact-submit': 'Enviar mensaje',
-    'contact-note': '* El formulario abre tu cliente de email predeterminado.',
     // Footer
     'footer-copy': 'Diseñado y desarrollado por <span class="accent">Santiago Botali</span> &mdash; 2025',
-    // Mailto body
-    'mailto-body': (name, email, message) => `Hola,\n\nMi nombre es ${name} y mi email es ${email}.\n\n${message}`,
     // Typed phrases
     'typed-phrases': ['Ingeniero en Sistemas', 'Machine Learning', 'Data Science', 'Visión Computacional', 'Automatización IA'],
   },
@@ -156,11 +153,8 @@ const translations = {
     'contact-ph-subject': 'What do you want to talk about?',
     'contact-ph-message': 'Tell me more about your project or question...',
     'contact-submit': 'Send message',
-    'contact-note': '* The form opens your default email client.',
     // Footer
     'footer-copy': 'Designed and developed by <span class="accent">Santiago Botali</span> &mdash; 2025',
-    // Mailto body
-    'mailto-body': (name, email, message) => `Hello,\n\nMy name is ${name} and my email is ${email}.\n\n${message}`,
     // Typed phrases
     'typed-phrases': ['Systems Engineer', 'Machine Learning', 'Data Science', 'Computer Vision', 'AI Automation'],
   }
